@@ -93,6 +93,7 @@
       "footer.line": "혼자 하는 일을 조금 더 빨리.",
       "footer.home": "도구 전체",
       "footer.other": "실수령액 계산기",
+      "footer.kmong": "크몽 제작 의뢰",
       "footer.fine": "© 2026 oddoogy tools · 쇼츠·릴스·틱톡 제작을 돕는 무료 도구 모음입니다. 이 사이트는 YouTube, Meta, TikTok과 제휴 관계가 없으며 상표는 각 소유자의 것입니다.",
       /* dynamic */
       "note.shorts": "쇼츠는 오른쪽 버튼 열이 세로로 길어 오른쪽 여백이 192px입니다. 자막은 화면 중심(x=540)이 아니라 안전 박스 중심(x=468)에 맞추세요.",
@@ -225,6 +226,7 @@
       "footer.line": "A little faster at working alone.",
       "footer.home": "All tools",
       "footer.other": "Take-home calculator",
+      "footer.kmong": "Order on Kmong",
       "footer.fine": "© 2026 oddoogy tools · Free tools for short-form creators. Not affiliated with YouTube, Meta or TikTok; trademarks belong to their owners.",
       "note.shorts": "Shorts keeps 192px on the right for the button column. Centre captions on the box's centre (x=468), not the frame's (x=540).",
       "note.reels": "Reels covers the bottom 35% with username, caption and audio, and the action rail rises above it, so the safe area is L-shaped.",

@@ -91,6 +91,7 @@
       "footer.line": "혼자 하는 일을 조금 더 빨리.",
       "footer.home": "도구 전체",
       "footer.other": "숏폼 안전영역 체커",
+      "footer.kmong": "크몽 제작 의뢰",
       "footer.fine": "© 2026 oddoogy tools · 프리랜서·N잡러를 위한 무료 계산 도구. 세무·법률 조언이 아닙니다. 상표는 각 소유자의 것입니다.",
       /* dynamic */
       "note.kmong": "서비스 이용료 16.4%(70만 원까지)·9.4%(200만 원까지)·4.4%(초과분) + 결제망 이용료 3.3% + 그 합계의 부가세 10%. 70만 원 이하라면 21.67%가 빠집니다.",
@@ -214,6 +215,7 @@
       "footer.line": "A little faster at working alone.",
       "footer.home": "All tools",
       "footer.other": "Safe-zone checker",
+      "footer.kmong": "Order on Kmong",
       "footer.fine": "© 2026 oddoogy tools · Free calculators for freelancers and side hustlers. Not tax or legal advice. Trademarks belong to their owners.",
       "note.kmong": "Service fee 16.4% (to 700k) · 9.4% (to 2M) · 4.4% (above), network fee 3.3%, plus 10% VAT on the fees. Under 700k that is 21.67%.",
       "note.soomgo": "No transaction fee for the provider. Quotes cost cache credits and the customer pays 3.5% on Soomgo Pay.",
